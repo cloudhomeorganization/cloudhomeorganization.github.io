@@ -16,12 +16,12 @@
 
 整理前，書桌與床鋪周圍有許多不同類型的小物，經常隨手放置。有些物品不知道該放在哪裡，久而久之也不再特別尋找；相同物品散落在不同位置，有時整理時還會發現好幾個一樣的東西。  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-001.jpeg)  
+![影像](images/image-tidy-post3-001.jpeg)  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-002.jpeg)  
+![影像](images/image-tidy-post3-002.jpeg)  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-003.jpeg)  
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-004.jpeg)  
+![影像](images/image-tidy-post3-003.jpeg)  
+![影像](images/image-tidy-post3-004.jpeg)  
 
 我們先將物品下架集中後，依照物品類型進行分類，再參考屋主實際使用的情境安排位置：  
 
@@ -33,14 +33,14 @@
 
 我們希望每個物品都有適合自己的位置，而不是為了整齊，把東西收進一個平常不方便拿取的地方。  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-005.jpeg)  
+![影像](images/image-tidy-post3-005.jpeg)  
 ▲ 保養品放在靠床側的化妝桌，方便坐在床上拿取。  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-006.jpeg)  
+![影像](images/image-tidy-post3-006.jpeg)  
 ▲ 床頭：精油、筆記本與文具、痠痛貼布、藥膏及護手霜。  
 
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-007.jpeg)  
-![盛o Saiecn](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-008.jpeg)  
+![影像](images/image-tidy-post3-007.jpeg)  
+![盛o Saiecn](images/image-tidy-post3-008.jpeg)  
 ▲ 遊戲片則安排在床尾。  
 
 ### 不知道該放哪裡的物品，也需要重新確認  
@@ -66,6 +66,6 @@
 
 ++註：本案屋主有使用收納品代購服務。++  
 
-![哇塞 整理一下的好棒喔 謝謝品昀](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-009.jpeg)  
-![影像](/Users/wangken/Documents/cloudhome-page/讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地/Attachments/image-tidy-post3-010.jpeg)  
+![哇塞 整理一下的好棒喔 謝謝品昀](images/image-tidy-post3-009.jpeg)  
+![影像](images/image-tidy-post3-010.jpeg)  
 ▲ 協助家人（屋主)預約的委託人，發來的屋主回饋。  
