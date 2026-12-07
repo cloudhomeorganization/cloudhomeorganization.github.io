@@ -3,7 +3,7 @@ title: "讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線"
 meta_title: "讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線"
 description: "收納整理"
 date: 2026-12-06T12:00:00Z
-image: "/images/image-tidy-post4-002.png"
+image: "/images/image-tidy-post4-002.jpeg"
 categories: ["整理案例"]
 author: "☁️"
 tags: ["衣櫃整理","區域整理","臥室整理","書桌整理"]
@@ -12,17 +12,17 @@ draft: false
 
 # 讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線  
 
-**整理空間｜**衣櫃  
+**整理空間｜** 衣櫃  
 **整理師｜** 1 位整理師  
-**加總時數｜**5 小時  
-**實際執行天數｜**1天  
+**加總時數｜** 5 小時  
+**實際執行天數｜** 1天  
 
 
 ## 沒有合適的衣櫃，先從空間丈量與家具配置開始  
 
 這次臥室整理前，屋主的衣物主要以堆疊方式放置，沒有合適的衣櫃可以分類收納，不僅不容易翻找，包包也沒有固定位置，只能隨意吊掛。  
 
-![影像](Attachments/image-tidy-post4-001.jpeg)  
+![影像](images/image-tidy-post4-001.jpeg)  
 
 要改善這個問題，第一步並不是直接挑選衣櫃，而是先確認房間有哪些空間條件，以及屋主需要什麼樣的衣物收納方式。  
 
@@ -41,7 +41,7 @@ draft: false
 
 為了確認家具配置不會影響使用，我們也實際坐在電腦桌的位置，測試椅子進出所需的空間，而不是只用尺寸判斷家具能不能放下。  
 
-![影像](Attachments/image-tidy-post4-002.jpeg)  
+![影像](images/image-tidy-post4-002.jpeg)  
 
 ## 家具到位後，再依照衣物類型安排收納  
 
@@ -56,9 +56,9 @@ draft: false
 * 包包則集中安排在摺衣矮櫃上方，搭配收納籃收納，讓原本隨意吊掛的包包也有固定位置。  
   
 
-![影像](Attachments/image-tidy-post4-003.jpeg)  
+![影像](images/image-tidy-post4-003.jpeg)  
 
-![IMG_20261206_012239_3.MOV_1](Attachments/image-tidy-post4-004.mp4)  
+![IMG_20261206_012239_3.MOV_1](images/image-tidy-post4-004.mp4)  
 
 ## 讓家具配置與衣物需求互相配合  
 
