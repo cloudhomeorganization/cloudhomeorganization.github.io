@@ -10,7 +10,6 @@ tags: ["衣櫃整理","區域整理","臥室整理","書桌整理"]
 draft: false
 ---
 
-# 讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線  
 
 **整理空間｜** 衣櫃  
 **整理師｜** 1 位整理師  
@@ -58,7 +57,10 @@ draft: false
 
 ![影像](images/image-tidy-post4-003.jpeg)  
 
-![IMG_20261206_012239_3.MOV_1](images/image-tidy-post4-004.mp4)  
+<video controls preload="metadata">
+  <source src="/images/image-tidy-post4-004.mp4" type="video/mp4">
+  您的瀏覽器不支援影片播放。
+</video> 
 
 ## 讓家具配置與衣物需求互相配合  
 
