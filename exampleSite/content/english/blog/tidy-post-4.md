@@ -3,7 +3,7 @@ title: "讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線"
 meta_title: "讓衣櫃符合空間條件：兼顧吊掛、摺衣與日常動線"
 description: "收納整理"
 date: 2026-12-06T12:00:00Z
-image: "/images/image-tidy-post4-002.jpg"
+image: "/images/image-tidy-post4-000.jpg"
 categories: ["整理案例"]
 author: "☁️"
 tags: ["衣櫃整理","區域整理","臥室整理","書桌整理"]
