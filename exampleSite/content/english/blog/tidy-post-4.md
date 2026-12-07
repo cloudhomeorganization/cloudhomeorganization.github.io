@@ -57,10 +57,10 @@ draft: false
 
 ![影像](images/image-tidy-post4-003.jpeg)  
 
-<video controls preload="metadata">
-  <source src="/images/image-tidy-post4-004.mp4" type="video/mp4">
+<video controls preload="metadata" style="max-width: 100%;">
+  <source src="/videos/image-tidy-post4-004.mp4" type="video/mp4">
   您的瀏覽器不支援影片播放。
-</video> 
+</video>
 
 ## 讓家具配置與衣物需求互相配合  
 
