@@ -3,7 +3,7 @@ title: "讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，
 meta_title: "讓收納配合生活習慣：從凌亂堆放到整潔好用的臥室，打造個人床の休閒小天地"
 description: "收納整理"
 date: 2026-12-06T12:00:00Z
-image: "/images/image-tidy-post3-002.jpeg"
+image: "/images/image-tidy-post3-000.jpg"
 categories: ["整理案例"]
 author: "☁️"
 tags: ["衣櫃整理","區域整理","臥室整理"]
@@ -79,4 +79,4 @@ draft: false
 
 ![哇塞 整理一下的好棒喔 謝謝品昀](images/image-tidy-post3-009.jpeg)  
 ![影像](images/image-tidy-post3-010.jpeg)  
-▲ 協助家人（屋主)預約的委託人，發來的屋主回饋。  
+▲ 協助家人（屋主）預約的委託人，發來的屋主回饋。  
